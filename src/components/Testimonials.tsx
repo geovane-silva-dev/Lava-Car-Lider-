@@ -9,7 +9,7 @@ import { TestimonialItem } from '../types';
  * REQUISITO MANDATÓRIO:
  * Não foram fornecidos depoimentos reais da empresa. Os cards abaixo
  * funcionam estritamente como placeholders estruturados no layout para
- * que os depoimentos e avaliações reais de clientes de Marechal Mallet
+ * que os depoimentos e avaliações reais de clientes de Mallet
  * e região possam ser adicionados aqui posteriormente.
  * =========================================================================
  */

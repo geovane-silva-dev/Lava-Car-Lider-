@@ -18,10 +18,10 @@ export const Footer: React.FC = () => {
           <div className="space-y-4">
             <Logo size="md" showSubtitle />
             <p className="text-xs text-zinc-400 leading-relaxed max-w-sm mt-3">
-              Estética Automotiva Sustentável do Sul do Brasil. Cuidado técnico de alta precisão para carros e caminhões desde 1992.
+              1º Lava Car Autossustentável do Sul do Brasil. Estética automotiva para linha leve e pesada com reuso de água, energia solar e operação regularizada - IAT.
             </p>
             <div className="text-xs font-mono text-zinc-400 pt-1">
-              Fundação: <strong className="text-zinc-200">1992</strong> · Marechal Mallet - PR
+              Desde <strong className="text-zinc-200">1992</strong> · Mallet - PR
             </div>
           </div>
 

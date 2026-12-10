@@ -6,7 +6,7 @@ export const WhatsAppButton: React.FC = () => {
   const [showTooltip, setShowTooltip] = useState(false);
 
   return (
-    <div className="fixed bottom-6 right-6 z-40 flex items-center gap-3">
+    <div className="fixed bottom-14 right-6 z-40 flex items-center gap-3">
       {/* Tooltip on desktop */}
       {showTooltip && (
         <div className="hidden sm:flex items-center gap-2 bg-[#090A0C] border border-zinc-700 text-white text-xs px-3.5 py-2 rounded-sm shadow-xl animate-in fade-in slide-in-from-right-2 duration-150">

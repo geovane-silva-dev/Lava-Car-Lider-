@@ -68,8 +68,8 @@ export const Logo: React.FC<LogoProps> = ({
           <span className="ml-1.5 text-[#DC2626] text-base md:text-lg tracking-tight font-black">LÍDER</span>
         </div>
         {showSubtitle && (
-          <span className="text-[10px] tracking-[0.2em] uppercase text-zinc-400 font-medium">
-            Estética Automotiva · Desde 1992
+          <span className="text-[10px] tracking-[0.18em] uppercase text-zinc-400 font-medium">
+            Estética Automotiva · Linha Leve e Pesada
           </span>
         )}
       </div>

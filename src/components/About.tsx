@@ -37,8 +37,8 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal }) => {
               
               {/* Corner badge highlight */}
               <div className="absolute bottom-5 left-5 bg-[#090A0C]/90 backdrop-blur-md border-l-4 border-[#DC2626] px-4 py-3 text-left">
-                <div className="text-xs uppercase tracking-wider text-zinc-400">Padrão de Precisão</div>
-                <div className="text-sm font-bold text-white uppercase tracking-tight">Carros e Veículos Pesados</div>
+                <div className="text-xs uppercase tracking-wider text-zinc-400">Estética Automotiva</div>
+                <div className="text-sm font-bold text-white uppercase tracking-tight">Linha Leve e Pesada</div>
               </div>
             </div>
           </div>
@@ -48,13 +48,13 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal }) => {
             
             <div className="text-zinc-300 text-lg leading-relaxed space-y-4">
               <p>
-                A <strong className="text-white font-semibold">Lava Car Líder</strong> atua desde <span className="text-[#DC2626] font-bold">1992</span> no segmento de estética automotiva, oferecendo um padrão de cuidado voltado para carros e caminhões.
+                A <strong className="text-white font-semibold">Lava Car Líder</strong> atua desde <span className="text-[#DC2626] font-bold">1992</span> no segmento de estética automotiva para <strong className="text-white font-semibold">linha leve e pesada</strong>, oferecendo um padrão de cuidado voltado para carros e caminhões.
               </p>
               <p className="text-zinc-400 text-base leading-relaxed">
-                Ao longo de mais de três décadas de história em Marechal Mallet e região, consolidamos processos que combinam técnica profissional, produtos selecionados e respeito ao patrimônio de cada cliente — do veículo de passeio ao caminhão de carga pesada.
+                Ao longo de mais de três décadas de história em Mallet e região, consolidamos processos padronizados que combinam técnica profissional, estrutura adequada para caminhões e respeito ao patrimônio de cada cliente.
               </p>
               <p className="text-zinc-400 text-base leading-relaxed">
-                Nossa atuação valoriza o cuidado sustentável com uso consciente de recursos, elevando a durabilidade da pintura, dos plásticos e do interior automotivo.
+                Somos o <strong className="text-emerald-400 font-semibold">1º Lava Car Autossustentável do Sul do Brasil</strong>, operando com sistema de reuso de água, energia solar na operação, controle de consumo e impacto ambiental, além de operação regularizada junto ao <strong className="text-zinc-200 font-semibold">IAT (Paraná)</strong>.
               </p>
             </div>
 

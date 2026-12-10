@@ -24,7 +24,7 @@ export const Location: React.FC = () => {
             Encontre a Lava Car Líder
           </h2>
           <p className="text-zinc-400 text-sm sm:text-base mt-2">
-            Venha conhecer nossa estrutura em Marechal Mallet, Paraná.
+            Venha conhecer nossa estrutura em Mallet, Paraná.
           </p>
         </div>
 
@@ -135,8 +135,8 @@ export const Location: React.FC = () => {
           {/* Right Column: Google Maps Embed Frame */}
           <div className="lg:col-span-7 h-full min-h-[360px] sm:min-h-[420px] rounded-sm overflow-hidden border border-zinc-800 bg-zinc-950 relative shadow-xl">
             <iframe
-              title="Localização da Lava Car Líder - Marechal Mallet PR"
-              src="https://maps.google.com/maps?q=Rua%20Santos%20Dumont%2C%20391%2C%20Marechal%20Mallet%20-%20PR&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              title="Localização da Lava Car Líder - Mallet PR"
+              src="https://maps.google.com/maps?q=Rua%20Santos%20Dumont%2C%20391%2C%20Mallet%20-%20PR&t=&z=16&ie=UTF8&iwloc=&output=embed"
               className="w-full h-full min-h-[380px] lg:min-h-[440px] border-0 filter invert-[0.9] hue-rotate-180 contrast-[1.1] grayscale-[0.2]"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

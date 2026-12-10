@@ -19,7 +19,7 @@ export const Process: React.FC<{ onOpenQuoteModal: () => void }> = ({ onOpenQuot
     {
       step: '03',
       title: 'Leve seu Veículo',
-      description: 'Traga seu carro ou caminhão ao nosso endereço na Rua Santos Dumont, em Marechal Mallet.',
+      description: 'Traga seu carro ou caminhão ao nosso endereço na Rua Santos Dumont, em Mallet.',
       icon: Car,
     },
     {

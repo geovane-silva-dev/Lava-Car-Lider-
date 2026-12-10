@@ -1,10 +1,58 @@
 export interface ServiceItem {
   id: string;
+  number: string;
   title: string;
   shortDescription: string;
-  category: "geral" | "carros" | "caminhoes" | "detalhamento";
-  iconName: "sparkles" | "shield" | "truck" | "droplets" | "disc" | "car" | "wind";
-  isPlaceholderSuggestion?: boolean;
+  category: "comercial" | "detalhada" | "higienizacao" | "polimentos" | "motos" | "adicionais";
+  iconName: "sparkles" | "shield" | "truck" | "droplets" | "disc" | "car" | "wind" | "bike" | "plus";
+}
+
+export interface CommercialWashPackage {
+  id: string;
+  name: string;
+  version: string;
+  features: string[];
+  highlightFeature?: string;
+  prices: {
+    carro: string;
+    suv: string;
+    caminhonete: string;
+  };
+  note: string;
+}
+
+export interface DetailedWashPackage {
+  id: string;
+  name: string;
+  subtitle: string;
+  badge: string;
+  features: string[];
+  highlightFeatures?: string[];
+  prices: {
+    carro: string;
+    suv: string;
+    caminhonete: string;
+  };
+  note?: string;
+}
+
+export interface MotoWashPackage {
+  id: string;
+  name: string;
+  subtitle: string;
+  badge: string;
+  features: string[];
+  price: string;
+  note?: string;
+}
+
+export interface AdditionalServiceItem {
+  id: string;
+  name: string;
+  price: string;
+  note?: string;
+  category: 'adicionais' | 'cuidados-internos' | 'lavacao-externa';
+  categoryLabel: string;
 }
 
 export interface DifferentialItem {

@@ -31,12 +31,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuoteModal }) => {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-12 md:py-20">
         <div className="max-w-3xl">
           {/* Trust Marker (Unboxed metadata with typographic separator) */}
-          <div className="inline-flex items-center gap-2.5 text-xs sm:text-sm uppercase tracking-widest text-zinc-300 mb-6 font-semibold">
+          <div className="inline-flex flex-wrap items-center gap-2.5 text-xs sm:text-sm uppercase tracking-widest text-zinc-300 mb-6 font-semibold">
             <span className="text-[#DC2626] font-bold">Desde 1992</span>
             <span aria-hidden="true" className="text-zinc-600">·</span>
-            <span className="text-zinc-300">Carros e Caminhões</span>
+            <span className="text-zinc-300">Linha Leve e Pesada</span>
             <span aria-hidden="true" className="text-zinc-600">·</span>
-            <span className="text-zinc-400">Marechal Mallet - PR</span>
+            <span className="text-emerald-400">1º Autossustentável do Sul do Brasil</span>
           </div>
 
           {/* Main Headline */}
@@ -86,8 +86,8 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuoteModal }) => {
                 <span className="w-2.5 h-2.5 rounded-full bg-[#DC2626]" />
               </div>
               <div>
-                <div className="text-sm font-bold text-white uppercase tracking-wide">Linha Completa</div>
-                <div className="text-xs text-zinc-400 mt-0.5">Veículos leves e pesados</div>
+                <div className="text-sm font-bold text-white uppercase tracking-wide">Linha Leve e Pesada</div>
+                <div className="text-xs text-zinc-400 mt-0.5">Estrutura para carros e caminhões</div>
               </div>
             </div>
 
@@ -96,8 +96,8 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuoteModal }) => {
                 <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
               </div>
               <div>
-                <div className="text-sm font-bold text-white uppercase tracking-wide">Cuidado Sustentável</div>
-                <div className="text-xs text-zinc-400 mt-0.5">Uso responsável de água e insumos</div>
+                <div className="text-sm font-bold text-white uppercase tracking-wide">Autossustentável · IAT</div>
+                <div className="text-xs text-zinc-400 mt-0.5">Reuso de água e energia solar</div>
               </div>
             </div>
           </div>

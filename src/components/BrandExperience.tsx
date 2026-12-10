@@ -36,10 +36,12 @@ export const BrandExperience: React.FC = () => {
           Experiência construída ao longo de décadas cuidando de veículos.
         </p>
 
-        <div className="mt-8 flex items-center justify-center gap-3 text-xs sm:text-sm text-zinc-400 uppercase tracking-widest font-medium">
-          <span>Estética Automotiva Sustentável</span>
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm text-zinc-400 uppercase tracking-widest font-medium">
+          <span className="text-emerald-400">1º Lava Car Autossustentável do Sul do Brasil</span>
           <span aria-hidden="true" className="text-zinc-600">·</span>
-          <span>Marechal Mallet, Paraná</span>
+          <span>Linha Leve e Pesada</span>
+          <span aria-hidden="true" className="text-zinc-600">·</span>
+          <span>Mallet, Paraná</span>
         </div>
 
       </div>
