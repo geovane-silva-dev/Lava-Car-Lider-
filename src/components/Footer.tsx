@@ -1,7 +1,7 @@
 import React from 'react';
 import { Logo } from './Logo';
 import { COMPANY_CONFIG } from '../config/company';
-import { Instagram, MapPin, ArrowUp, Phone } from 'lucide-react';
+import { Instagram, MapPin, ArrowUp, Phone, ShoppingBag, ExternalLink } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -91,6 +91,24 @@ export const Footer: React.FC = () => {
                 <div>
                   <div className="font-semibold text-white">Instagram</div>
                   <div className="text-zinc-400">{COMPANY_CONFIG.social.instagram.display}</div>
+                </div>
+              </a>
+
+              <a
+                href={COMPANY_CONFIG.store.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2.5 text-zinc-300 hover:text-white transition-colors group"
+              >
+                <div className="w-8 h-8 rounded-sm bg-zinc-900 border border-zinc-800 flex items-center justify-center text-[#DC2626] group-hover:border-zinc-700">
+                  <ShoppingBag className="w-4 h-4" />
+                </div>
+                <div>
+                  <div className="font-semibold text-white flex items-center gap-1">
+                    <span>Loja Online</span>
+                    <ExternalLink className="w-3 h-3 text-zinc-400" />
+                  </div>
+                  <div className="text-zinc-400">{COMPANY_CONFIG.store.displayUrl}</div>
                 </div>
               </a>
 

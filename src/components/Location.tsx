@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { COMPANY_CONFIG } from '../config/company';
-import { MapPin, Navigation, ExternalLink, Instagram, Phone, Copy, Check } from 'lucide-react';
+import { MapPin, Navigation, ExternalLink, Instagram, Phone, Copy, Check, ShoppingBag } from 'lucide-react';
 
 export const Location: React.FC = () => {
   const [copied, setCopied] = useState(false);
@@ -120,6 +120,33 @@ export const Location: React.FC = () => {
                 </div>
                 <div className="text-xs text-zinc-400 mt-1">
                   Acompanhe fotos e novidades
+                </div>
+              </a>
+
+              {/* Loja Online Card */}
+              <a
+                href={COMPANY_CONFIG.store.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="sm:col-span-2 group p-5 bg-[#090A0C] border border-red-900/50 hover:border-[#DC2626] rounded-sm transition-colors flex items-center justify-between gap-4"
+              >
+                <div>
+                  <div className="flex items-center gap-2 text-[#DC2626] mb-1.5">
+                    <ShoppingBag className="w-4 h-4" />
+                    <span className="text-xs uppercase font-bold tracking-wider text-zinc-300">
+                      Loja Online Oficial
+                    </span>
+                  </div>
+                  <div className="text-base font-bold text-white group-hover:text-red-400 transition-colors">
+                    {COMPANY_CONFIG.store.displayUrl}
+                  </div>
+                  <div className="text-xs text-zinc-400 mt-0.5">
+                    Produtos de estética automotiva da {COMPANY_CONFIG.store.name}
+                  </div>
+                </div>
+                <div className="inline-flex items-center gap-1.5 px-3.5 py-2 text-[11px] font-bold uppercase tracking-wider text-white bg-[#DC2626] group-hover:bg-[#B91C1C] rounded-sm transition-colors shrink-0">
+                  <span>Visitar Loja</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
                 </div>
               </a>
 

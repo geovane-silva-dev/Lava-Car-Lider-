@@ -1,6 +1,6 @@
 import React from 'react';
 import { COMPANY_CONFIG, buildWhatsAppUrl } from '../config/company';
-import { MessageCircle, ShieldCheck, Phone } from 'lucide-react';
+import { MessageCircle, ShieldCheck, Phone, ShoppingBag, ExternalLink } from 'lucide-react';
 
 interface CTASectionProps {
   onOpenQuoteModal: () => void;
@@ -53,10 +53,23 @@ export const CTASection: React.FC<CTASectionProps> = ({ onOpenQuoteModal }) => {
           </button>
         </div>
 
-        {/* Phone info */}
-        <div className="mt-6 flex items-center justify-center gap-2 text-xs text-zinc-400 font-mono">
-          <Phone className="w-3.5 h-3.5 text-zinc-400" />
-          <span>WhatsApp Oficial: {COMPANY_CONFIG.whatsappFormatted}</span>
+        {/* Phone & Store info */}
+        <div className="mt-6 flex flex-wrap items-center justify-center gap-4 text-xs text-zinc-400 font-mono">
+          <div className="inline-flex items-center gap-2">
+            <Phone className="w-3.5 h-3.5 text-zinc-400" />
+            <span>WhatsApp Oficial: {COMPANY_CONFIG.whatsappFormatted}</span>
+          </div>
+          <span aria-hidden="true" className="text-zinc-700 hidden sm:inline">|</span>
+          <a
+            href={COMPANY_CONFIG.store.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-zinc-300 hover:text-white underline decoration-red-600/60 underline-offset-4 transition-colors"
+          >
+            <ShoppingBag className="w-3.5 h-3.5 text-[#DC2626]" />
+            <span>Loja Oficial: {COMPANY_CONFIG.store.displayUrl}</span>
+            <ExternalLink className="w-3 h-3" />
+          </a>
         </div>
 
       </div>

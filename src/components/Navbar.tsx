@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Logo } from './Logo';
 import { COMPANY_CONFIG, buildWhatsAppUrl } from '../config/company';
-import { Menu, X, ArrowUpRight } from 'lucide-react';
+import { Menu, X, ArrowUpRight, ExternalLink, ShoppingBag } from 'lucide-react';
 
 interface NavbarProps {
   onOpenQuoteModal?: () => void;
@@ -28,7 +28,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuoteModal }) => {
     { label: 'Início', href: '#inicio' },
     { label: 'Sobre', href: '#sobre' },
     { label: 'Serviços', href: '#servicos' },
-    { label: 'Diferenciais', href: '#diferenciais' },
     { label: 'Galeria', href: '#galeria' },
     { label: 'Depoimentos', href: '#depoimentos' },
     { label: 'Contato', href: '#contato' },
@@ -47,12 +46,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuoteModal }) => {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between gap-6">
           {/* Zone 1: Brand Wordmark / Logo */}
           <a
             href="#inicio"
             aria-label="Lava Car Líder - Início"
-            className="flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 rounded"
+            className="flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 rounded"
           >
             <Logo size={isScrolled ? 'sm' : 'md'} />
           </a>
@@ -60,17 +59,27 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuoteModal }) => {
           {/* Zone 2: Navigation Links (Desktop) */}
           <nav
             aria-label="Navegação Principal"
-            className="hidden lg:flex items-center gap-7 text-sm font-medium tracking-wide text-zinc-300"
+            className="hidden lg:flex items-center gap-6 text-sm font-medium tracking-wide text-zinc-300"
           >
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="relative py-1 text-zinc-300 hover:text-white transition-colors duration-150 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-[#DC2626] hover:after:w-full after:transition-all after:duration-200"
+                className="relative py-1 text-zinc-300 hover:text-white transition-colors duration-150 whitespace-nowrap shrink-0 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-[#DC2626] hover:after:w-full after:transition-all after:duration-200"
               >
                 {link.label}
               </a>
             ))}
+            <a
+              href={COMPANY_CONFIG.store.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="relative py-1 inline-flex items-center gap-1.5 text-white font-semibold hover:text-[#DC2626] transition-colors duration-150 whitespace-nowrap shrink-0 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-[#DC2626] hover:after:w-full after:transition-all after:duration-200"
+            >
+              <ShoppingBag className="w-3.5 h-3.5 text-[#DC2626]" />
+              <span>Loja</span>
+              <ExternalLink className="w-3 h-3 text-zinc-400" />
+            </a>
           </nav>
 
           {/* Zone 3: Primary Action */}
@@ -117,6 +126,19 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuoteModal }) => {
                 {link.label}
               </a>
             ))}
+              <a
+                href={COMPANY_CONFIG.store.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={handleLinkClick}
+                className="px-3 py-2 text-base font-semibold text-white hover:bg-zinc-800/40 rounded transition-colors flex items-center justify-between"
+              >
+                <span className="inline-flex items-center gap-2">
+                  <ShoppingBag className="w-4 h-4 text-[#DC2626]" />
+                  <span>Loja Online ({COMPANY_CONFIG.store.displayUrl})</span>
+                </span>
+                <ExternalLink className="w-4 h-4 text-zinc-400" />
+              </a>
             <div className="pt-3 border-t border-zinc-800/80 flex flex-col gap-2.5">
               <button
                 onClick={() => {

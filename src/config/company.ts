@@ -64,7 +64,12 @@ export const COMPANY_CONFIG = {
     mapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3594.137351659972!2d-50.771895!3d-25.688175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94efaa4b09ec258b%3A0xc3f6a27e0eeef753!2sR.+Santos+Dumont%2C+391+-+Mallet%2C+PR%2C+84570-000!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr",
   },
 
-  // Redes Sociais
+  // Redes Sociais & Loja Online
+  store: {
+    name: "Líder Auto Pro",
+    url: "https://liderautopro.com.br/",
+    displayUrl: "liderautopro.com.br",
+  },
   social: {
     instagram: {
       handle: "@lavacar lider",

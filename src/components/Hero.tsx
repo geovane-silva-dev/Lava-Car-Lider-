@@ -1,6 +1,6 @@
 import React from 'react';
 import { COMPANY_CONFIG } from '../config/company';
-import { ShieldCheck, ArrowRight, MessageCircle } from 'lucide-react';
+import { ShieldCheck, ArrowRight, MessageCircle, ShoppingBag, ExternalLink } from 'lucide-react';
 import heroImage from '../assets/images/hero_car_detailing_1790713345452.jpg';
 
 interface HeroProps {
@@ -68,6 +68,21 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuoteModal }) => {
               className="inline-flex items-center justify-center px-7 py-4 text-sm font-semibold uppercase tracking-wider text-zinc-200 hover:text-white bg-zinc-900/80 hover:bg-zinc-800/90 border border-zinc-700/80 hover:border-zinc-500 rounded-sm transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400"
             >
               Conheça Nossos Serviços
+            </a>
+          </div>
+
+          {/* Visible Store Link */}
+          <div className="mt-5 flex flex-wrap items-center gap-2.5 text-xs sm:text-sm">
+            <ShoppingBag className="w-4 h-4 text-[#DC2626] shrink-0" />
+            <span className="text-zinc-400">Loja Oficial de Produtos:</span>
+            <a
+              href={COMPANY_CONFIG.store.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 font-bold text-white hover:text-[#DC2626] underline decoration-red-600/70 underline-offset-4 transition-colors"
+            >
+              <span>{COMPANY_CONFIG.store.displayUrl}</span>
+              <ExternalLink className="w-3.5 h-3.5" />
             </a>
           </div>
 
