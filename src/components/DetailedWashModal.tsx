@@ -159,7 +159,7 @@ export const DetailedWashModal: React.FC<DetailedWashModalProps> = ({
                 id="detailed-wash-modal-title"
                 className="text-2xl sm:text-3xl font-black font-display text-white uppercase tracking-tight mt-1"
               >
-                Lavagem Detalhada — Modelos e Valores
+                Lavação Detalhada — Modelos e Valores
               </h3>
               <p className="text-xs sm:text-sm text-zinc-400 mt-1">
                 Opções avançadas de detalhamento, descontaminação e proteção para o seu veículo.
@@ -170,7 +170,7 @@ export const DetailedWashModal: React.FC<DetailedWashModalProps> = ({
               type="button"
               onClick={onClose}
               className="p-2 text-zinc-400 hover:text-white hover:bg-zinc-800/70 rounded-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 shrink-0"
-              aria-label="Fechar opções de lavagem detalhada"
+              aria-label="Fechar opções de lavação detalhada"
             >
               <X className="w-5 h-5" />
             </button>

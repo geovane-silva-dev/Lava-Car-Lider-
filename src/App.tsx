@@ -84,7 +84,7 @@ export default function App() {
         {/* 2. Hero Section */}
         <Hero onOpenQuoteModal={() => handleOpenQuoteModal()} />
 
-        {/* 3. Sobre a Lava Car Líder */}
+        {/* 3. Sobre & Nossa História */}
         <About onOpenQuoteModal={() => handleOpenQuoteModal()} />
 
         {/* 4. Pausa de Marca / Experiência (DESDE 1992) */}

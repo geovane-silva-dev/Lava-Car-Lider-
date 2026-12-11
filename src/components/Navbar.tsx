@@ -26,10 +26,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuoteModal }) => {
 
   const navLinks = [
     { label: 'Início', href: '#inicio' },
-    { label: 'Sobre', href: '#sobre' },
+    { label: 'Sobre & História', href: '#sobre' },
     { label: 'Serviços', href: '#servicos' },
     { label: 'Galeria', href: '#galeria' },
-    { label: 'Depoimentos', href: '#depoimentos' },
     { label: 'Contato', href: '#contato' },
   ];
 

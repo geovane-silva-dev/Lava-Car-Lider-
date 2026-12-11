@@ -100,7 +100,7 @@ export const MotoWashModal: React.FC<MotoWashModalProps> = ({
                 id="moto-wash-modal-title"
                 className="text-2xl sm:text-3xl font-black font-display text-white uppercase tracking-tight mt-1"
               >
-                Lavagem de Motos — Modelos e Valores
+                Lavação de Motos — Modelos e Valores
               </h3>
               <p className="text-xs sm:text-sm text-zinc-400 mt-1">
                 Cuidado especializado para motocicletas: limpeza técnica, proteção de plásticos e enceramento premium.
@@ -111,7 +111,7 @@ export const MotoWashModal: React.FC<MotoWashModalProps> = ({
               type="button"
               onClick={onClose}
               className="p-2 text-zinc-400 hover:text-white hover:bg-zinc-800/70 rounded-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 shrink-0"
-              aria-label="Fechar opções de lavagem de motos"
+              aria-label="Fechar opções de lavação de motos"
             >
               <X className="w-5 h-5" />
             </button>

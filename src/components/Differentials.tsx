@@ -19,7 +19,7 @@ export const Differentials: React.FC = () => {
     {
       icon: Award,
       title: 'Processo Padronizado',
-      description: 'Rigor técnico e metodologia em cada etapa da lavagem e do detalhamento, garantindo o Padrão Líder.',
+      description: 'Rigor técnico e metodologia em cada etapa da lavação e do detalhamento, garantindo o Padrão Líder.',
       highlight: 'Critério Exigente',
     },
     {
@@ -52,7 +52,7 @@ export const Differentials: React.FC = () => {
             Diferenciais de Mercado
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black font-display text-white uppercase tracking-tight mt-2">
-            Por que escolher a Lava Car Líder?
+            Por que escolher o Lava Car Líder?
           </h2>
           <p className="text-zinc-400 text-base mt-3">
             Pilares construídos em mais de três décadas de dedicação ao setor automotivo e de transporte.
@@ -111,7 +111,7 @@ export const Differentials: React.FC = () => {
                 Estrutura Completa para Caminhões e Veículos Pesados
               </h3>
               <p className="text-zinc-300 text-sm sm:text-base leading-relaxed max-w-xl">
-                Sabemos da importância que um caminhão tem como ferramenta de trabalho e patrimônio. Oferecemos lavagem de chassi, tratamento de cabine, polimento e cuidados para quem roda estradas diariamente.
+                Sabemos da importância que um caminhão tem como ferramenta de trabalho e patrimônio. Oferecemos lavação de chassi, tratamento de cabine, polimento e cuidados para quem roda estradas diariamente.
               </p>
               <div className="mt-6 flex flex-wrap gap-4 text-xs uppercase tracking-wider text-zinc-400 font-semibold">
                 <span className="flex items-center gap-1.5">

@@ -193,7 +193,7 @@ export const CommercialWashModal: React.FC<CommercialWashModalProps> = ({
                 id="commercial-wash-modal-title"
                 className="text-2xl sm:text-3xl font-black font-display text-white uppercase tracking-tight mt-1"
               >
-                Lavagem Comercial — Modelos e Valores
+                Lavação Comercial — Modelos e Valores
               </h3>
               <p className="text-xs sm:text-sm text-zinc-400 mt-1">
                 Escolha o nível de cuidado ideal para o seu veículo e solicite seu orçamento diretamente.
@@ -204,7 +204,7 @@ export const CommercialWashModal: React.FC<CommercialWashModalProps> = ({
               type="button"
               onClick={onClose}
               className="p-2 text-zinc-400 hover:text-white hover:bg-zinc-800/70 rounded-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 shrink-0"
-              aria-label="Fechar opções de lavagem comercial"
+              aria-label="Fechar opções de lavação comercial"
             >
               <X className="w-5 h-5" />
             </button>

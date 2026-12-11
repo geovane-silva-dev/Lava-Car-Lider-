@@ -32,7 +32,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'galeria-2',
-    title: 'Estética Pesada e Lavagem de Caminhão',
+    title: 'Estética Pesada e Lavação de Caminhão',
     category: 'caminhoes',
     categoryLabel: 'Caminhões · Linha Pesada',
     imageSrc: imgTruck,
@@ -50,9 +50,9 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'galeria-4',
-    title: 'Pré-Lavagem com Snow Foam Ativo',
+    title: 'Pré-Lavação com Snow Foam Ativo',
     category: 'carros',
-    categoryLabel: 'Lavagem · Sustentável',
+    categoryLabel: 'Lavação · Sustentável',
     imageSrc: imgFoamWash,
     altText: 'Aplicação de espuma ativa densa para desprendimento de sujidade',
     description: 'Elimina partículas de sujeira sem atrito para preservar a pintura contra riscos.',

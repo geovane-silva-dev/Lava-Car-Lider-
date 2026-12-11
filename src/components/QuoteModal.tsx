@@ -56,7 +56,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                 ? 'Moto Ride'
                 : quoteContext === 'additional'
                   ? ADDITIONAL_SERVICES_ITEMS[0].name
-                  : 'Lavagem comercial')
+                  : 'Lavação comercial')
   );
   const [commercialModel, setCommercialModel] = useState('Lavação 1.0');
   const [detailedModel, setDetailedModel] = useState('Lavação 4.0');
@@ -71,11 +71,11 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
 
   const isCommercialFlow =
     quoteContext === 'commercial' ||
-    (quoteContext === 'general' && selectedService === 'Lavagem comercial');
+    (quoteContext === 'general' && selectedService === 'Lavação comercial');
 
   const isDetailedFlow =
     quoteContext === 'detailed' ||
-    (quoteContext === 'general' && selectedService === 'Lavagem detalhada');
+    (quoteContext === 'general' && selectedService === 'Lavação detalhada');
 
   const isInteriorFlow =
     quoteContext === 'interior' ||
@@ -87,7 +87,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
 
   const isMotoFlow =
     quoteContext === 'moto' ||
-    (quoteContext === 'general' && selectedService === 'Lavagem de motos');
+    (quoteContext === 'general' && selectedService === 'Lavação de motos');
 
   const isAdditionalFlow =
     quoteContext === 'additional' ||
@@ -114,7 +114,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
       return ['carro', 'suv', 'caminhonete'];
     }
     const activeService = quoteContext === 'service' ? preselectedService : selectedService;
-    if (activeService === 'Lavagem de motos') {
+    if (activeService === 'Lavação de motos') {
       return ['moto'];
     }
     return ['carro', 'suv', 'caminhonete', 'caminhao'];
@@ -145,7 +145,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
     } else if (quoteContext === 'service') {
       setSelectedService(preselectedService || 'Serviços adicionais');
     } else {
-      setSelectedService(preselectedService || 'Lavagem comercial');
+      setSelectedService(preselectedService || 'Lavação comercial');
     }
   }, [preselectedService, quoteContext, isOpen]);
 
@@ -222,13 +222,13 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
     if (quoteContext === 'commercial') {
       const price = getSelectedPackagePrice();
       serviceSummary = price
-        ? `Lavagem comercial — ${selectedService} (a partir de ${price})`
-        : `Lavagem comercial — ${selectedService}`;
+        ? `Lavação comercial — ${selectedService} (a partir de ${price})`
+        : `Lavação comercial — ${selectedService}`;
     } else if (quoteContext === 'detailed') {
       const price = getSelectedPackagePrice();
       serviceSummary = price
-        ? `Lavagem detalhada — ${selectedService} (a partir de ${price})`
-        : `Lavagem detalhada — ${selectedService}`;
+        ? `Lavação detalhada — ${selectedService} (a partir de ${price})`
+        : `Lavação detalhada — ${selectedService}`;
     } else if (quoteContext === 'interior') {
       const price = getSelectedPackagePrice();
       serviceSummary = price
@@ -242,23 +242,23 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
     } else if (quoteContext === 'moto') {
       const price = getSelectedPackagePrice();
       serviceSummary = price
-        ? `Lavagem de motos — ${selectedService} (a partir de ${price})`
-        : `Lavagem de motos — ${selectedService}`;
+        ? `Lavação de motos — ${selectedService} (a partir de ${price})`
+        : `Lavação de motos — ${selectedService}`;
     } else if (quoteContext === 'additional') {
       const price = getSelectedPackagePrice();
       serviceSummary = price
         ? `Serviços adicionais — ${selectedService} (${price})`
         : `Serviços adicionais — ${selectedService}`;
-    } else if (quoteContext === 'general' && selectedService === 'Lavagem comercial') {
+    } else if (quoteContext === 'general' && selectedService === 'Lavação comercial') {
       const price = getSelectedPackagePrice();
       serviceSummary = price
-        ? `Lavagem comercial — ${commercialModel} (a partir de ${price})`
-        : `Lavagem comercial — ${commercialModel}`;
-    } else if (quoteContext === 'general' && selectedService === 'Lavagem detalhada') {
+        ? `Lavação comercial — ${commercialModel} (a partir de ${price})`
+        : `Lavação comercial — ${commercialModel}`;
+    } else if (quoteContext === 'general' && selectedService === 'Lavação detalhada') {
       const price = getSelectedPackagePrice();
       serviceSummary = price
-        ? `Lavagem detalhada — ${detailedModel} (a partir de ${price})`
-        : `Lavagem detalhada — ${detailedModel}`;
+        ? `Lavação detalhada — ${detailedModel} (a partir de ${price})`
+        : `Lavação detalhada — ${detailedModel}`;
     } else if (quoteContext === 'general' && selectedService === 'Higienização interna') {
       const price = getSelectedPackagePrice();
       serviceSummary = price
@@ -269,11 +269,11 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
       serviceSummary = price
         ? `Polimentos — ${polishingModel} (a partir de ${price})`
         : `Polimentos — ${polishingModel}`;
-    } else if (quoteContext === 'general' && selectedService === 'Lavagem de motos') {
+    } else if (quoteContext === 'general' && selectedService === 'Lavação de motos') {
       const price = getSelectedPackagePrice();
       serviceSummary = price
-        ? `Lavagem de motos — ${motoModel} (a partir de ${price})`
-        : `Lavagem de motos — ${motoModel}`;
+        ? `Lavação de motos — ${motoModel} (a partir de ${price})`
+        : `Lavação de motos — ${motoModel}`;
     } else if (quoteContext === 'general' && selectedService === 'Serviços adicionais') {
       const price = getSelectedPackagePrice();
       serviceSummary = price
@@ -389,15 +389,15 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
         <div className="mb-6">
           <span className="text-xs uppercase tracking-widest text-[#DC2626] font-bold">
             {quoteContext === 'commercial'
-              ? 'Lavagem Comercial'
+              ? 'Lavação Comercial'
               : quoteContext === 'detailed'
-                ? 'Lavagem Detalhada'
+                ? 'Lavação Detalhada'
                 : quoteContext === 'interior'
                   ? 'Higienização Interna'
                   : quoteContext === 'polishing'
                     ? 'Polimentos'
                     : quoteContext === 'moto'
-                      ? 'Lavagem de Motos'
+                      ? 'Lavação de Motos'
                       : quoteContext === 'additional'
                         ? 'Serviços Adicionais'
                         : 'Simulação de Atendimento'}
@@ -425,7 +425,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
           {quoteContext === 'commercial' ? (
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">
-                2. Modelo de Lavagem Comercial
+                2. Modelo de Lavação Comercial
               </label>
               <select
                 value={selectedService}
@@ -453,7 +453,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
           ) : quoteContext === 'detailed' ? (
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">
-                2. Opção de Lavagem Detalhada
+                2. Opção de Lavação Detalhada
               </label>
               <select
                 value={selectedService}
@@ -537,7 +537,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
           ) : quoteContext === 'moto' ? (
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">
-                2. Opção de Lavagem de Motos
+                2. Opção de Lavação de Motos
               </label>
               <select
                 value={selectedService}
@@ -637,19 +637,19 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                   onChange={(e) => setSelectedService(e.target.value)}
                   className="w-full px-3.5 py-2.5 bg-zinc-900 border border-zinc-700 rounded-sm text-sm text-white focus:outline-none focus:border-[#DC2626]"
                 >
-                  <option value="Lavagem comercial">Lavagem comercial</option>
-                  <option value="Lavagem detalhada">Lavagem detalhada</option>
+                  <option value="Lavação comercial">Lavação comercial</option>
+                  <option value="Lavação detalhada">Lavação detalhada</option>
                   <option value="Higienização interna">Higienização interna</option>
                   <option value="Polimentos">Polimentos</option>
-                  <option value="Lavagem de motos">Lavagem de motos</option>
+                  <option value="Lavação de motos">Lavação de motos</option>
                   <option value="Serviços adicionais">Serviços adicionais</option>
                 </select>
               </div>
 
-              {selectedService === 'Lavagem comercial' && (
+              {selectedService === 'Lavação comercial' && (
                 <div>
                   <label className="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">
-                    Modelo de Lavagem Comercial
+                    Modelo de Lavação Comercial
                   </label>
                   <select
                     value={commercialModel}
@@ -675,10 +675,10 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                 </div>
               )}
 
-              {selectedService === 'Lavagem detalhada' && (
+              {selectedService === 'Lavação detalhada' && (
                 <div>
                   <label className="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">
-                    Opção de Lavagem Detalhada
+                    Opção de Lavação Detalhada
                   </label>
                   <select
                     value={detailedModel}
@@ -762,10 +762,10 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                 </div>
               )}
 
-              {selectedService === 'Lavagem de motos' && (
+              {selectedService === 'Lavação de motos' && (
                 <div>
                   <label className="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">
-                    Opção de Lavagem de Motos
+                    Opção de Lavação de Motos
                   </label>
                   <select
                     value={motoModel}

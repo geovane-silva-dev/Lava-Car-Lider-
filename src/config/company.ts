@@ -19,7 +19,7 @@ export const COMPANY_CONFIG = {
   sustainabilityPillars: [
     {
       title: "Sistema de reuso de água",
-      description: "Captação, tratamento e reaproveitamento contínuo da água utilizada nas lavagens.",
+      description: "Captação, tratamento e reaproveitamento contínuo da água utilizada nas lavações.",
     },
     {
       title: "Energia solar na operação",

@@ -47,7 +47,7 @@ const BEFORE_AFTER_CASES: BeforeAfterCase[] = [
     title: 'Lavação pesada de cabine, grade cromada e chassi',
     description:
       'Estrutura preparada para veículos de carga: remoção de barro de rodovia, limpeza técnica de metais e visibilidade total nos vidros.',
-    serviceName: 'Lavagem comercial',
+    serviceName: 'Lavação comercial',
     beforeImage: beforeTruckImg,
     afterImage: afterTruckImg,
     beforeAlt: 'Caminhão com barro de estrada na grade, para-choque e cabine antes da lavação pesada',

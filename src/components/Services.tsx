@@ -17,11 +17,11 @@ import { buildWhatsAppUrl } from '../config/company';
  * =========================================================================
  * CATEGORIAS OFICIAIS DE SERVIÇOS - LAVA CAR LÍDER
  * =========================================================================
- * 1. Lavagem comercial
- * 2. Lavagem detalhada
+ * 1. Lavação comercial
+ * 2. Lavação detalhada
  * 3. Higienização interna
  * 4. Polimentos
- * 5. Lavagem de motos
+ * 5. Lavação de motos
  * 6. Serviços adicionais
  * =========================================================================
  */
@@ -29,7 +29,7 @@ export const SERVICES_CATALOG: ServiceItem[] = [
   {
     id: 'lavagem-comercial',
     number: '01',
-    title: 'Lavagem comercial',
+    title: 'Lavação comercial',
     shortDescription:
       'Atendimento ágil e padronizado para veículos de passeio, utilitários, frotas e caminhões no dia a dia.',
     category: 'comercial',
@@ -38,7 +38,7 @@ export const SERVICES_CATALOG: ServiceItem[] = [
   {
     id: 'lavagem-detalhada',
     number: '02',
-    title: 'Lavagem detalhada',
+    title: 'Lavação detalhada',
     shortDescription:
       'Limpeza técnica minuciosa de carroceria, cantos, emblemas, caixas de roda e acabamentos externos.',
     category: 'detalhada',
@@ -65,7 +65,7 @@ export const SERVICES_CATALOG: ServiceItem[] = [
   {
     id: 'lavagem-de-motos',
     number: '05',
-    title: 'Lavagem de motos',
+    title: 'Lavação de motos',
     shortDescription:
       'Cuidado específico para motocicletas, respeitando componentes mecânicos, cromados e carenagens.',
     category: 'motos',

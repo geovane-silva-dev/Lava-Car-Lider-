@@ -11,20 +11,20 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuoteModal }) => {
   return (
     <section
       id="inicio"
-      className="relative min-h-[92vh] flex items-center justify-center pt-24 pb-16 overflow-hidden bg-[#090A0C]"
+      className="relative md:min-h-[92vh] flex items-center justify-center pt-24 pb-14 md:pt-28 md:pb-16 overflow-hidden bg-[#090A0C]"
     >
-      {/* Background Image with Optical Scrim */}
-      <div className="absolute inset-0 z-0 select-none">
+      {/* Background Image with Optical Scrim (Mobile-proportioned top frame + Full-bleed desktop) */}
+      <div className="absolute top-0 inset-x-0 h-[380px] sm:h-[460px] md:inset-0 md:h-full z-0 select-none overflow-hidden">
         <img
           src={heroImage}
           alt="Estética automotiva e polimento técnico detalhado - Lava Car Líder"
-          className="w-full h-full object-cover object-center filter brightness-90 scale-105 transition-transform duration-1000 ease-out"
+          className="w-full h-full object-cover object-[38%_62%] md:object-center filter brightness-90 md:scale-105 transition-transform duration-1000 ease-out"
           referrerPolicy="no-referrer"
         />
         {/* Measured dark gradient scrims for WCAG AA readability */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#090A0C] via-[#090A0C]/80 to-[#090A0C]/50" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#090A0C] via-transparent to-[#090A0C]/60" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-transparent via-[#090A0C]/40 to-[#090A0C]/90" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#090A0C]/90 via-[#090A0C]/70 to-[#090A0C]/40 md:from-[#090A0C] md:via-[#090A0C]/80 md:to-[#090A0C]/50" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#090A0C] via-[#090A0C]/35 to-[#090A0C]/70 md:via-transparent md:to-[#090A0C]/60" />
+        <div className="hidden md:block absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-transparent via-[#090A0C]/40 to-[#090A0C]/90" />
       </div>
 
       {/* Hero Content Container */}
