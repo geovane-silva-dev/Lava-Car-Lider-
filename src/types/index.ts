@@ -11,6 +11,7 @@ export interface CommercialWashPackage {
   id: string;
   name: string;
   version: string;
+  subtitle?: string;
   features: string[];
   highlightFeature?: string;
   prices: {

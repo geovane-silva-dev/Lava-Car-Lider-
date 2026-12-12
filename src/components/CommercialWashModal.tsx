@@ -60,6 +60,30 @@ export const COMMERCIAL_WASH_PACKAGES: CommercialWashPackage[] = [
     note: 'Os valores poderão ser ajustados conforme o nível de sujeira do veículo.',
   },
   {
+    id: 'lavacao-1-6',
+    name: 'Lavação 1.6',
+    version: '1.6',
+    subtitle: 'A preferida em lavações comerciais rápidas!',
+    features: [
+      'Aspiração interna completa, limpeza dos tapetes e cofre do estepe.',
+      'Lavação externa (lata e por baixo) com shampoo automotivo.',
+      'Limpeza das caixas de roda.',
+      'Secagem externa total.',
+      'Limpeza detalhada dos emblemas, cantos e frisos.',
+      'Limpeza na parte interna (vidros, painel, contorno de portas, porta-malas...).',
+      'Condicionamento nos plásticos internos.',
+      'Limpeza simples e hidratação nos bancos de couro (se possuir).',
+      'Revitalização dos plásticos externos.',
+      'Selagem dos pneus.',
+    ],
+    prices: {
+      carro: 'R$ 95,00',
+      suv: 'R$ 115,00',
+      caminhonete: 'R$ 130,00',
+    },
+    note: 'Os valores poderão ser ajustados conforme o nível de sujeira do veículo.',
+  },
+  {
     id: 'lavacao-1-8',
     name: 'Lavação 1.8',
     version: '1.8',
@@ -250,13 +274,20 @@ export const CommercialWashModal: React.FC<CommercialWashModalProps> = ({
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
                 {/* Left: Title & Description Checklist */}
                 <div className="lg:col-span-7 space-y-4">
-                  <div className="flex items-center gap-3">
-                    <h4 className="text-xl sm:text-2xl font-black font-display text-white uppercase tracking-tight">
-                      {pkg.name}
-                    </h4>
-                    <span className="px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-widest bg-zinc-900 border border-zinc-700 text-zinc-300 rounded-sm">
-                      Versão {pkg.version}
-                    </span>
+                  <div>
+                    <div className="flex items-center gap-3">
+                      <h4 className="text-xl sm:text-2xl font-black font-display text-white uppercase tracking-tight">
+                        {pkg.name}
+                      </h4>
+                      <span className="px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-widest bg-zinc-900 border border-zinc-700 text-zinc-300 rounded-sm">
+                        Versão {pkg.version}
+                      </span>
+                    </div>
+                    {pkg.subtitle && (
+                      <p className="text-xs sm:text-sm font-semibold text-[#DC2626] uppercase tracking-wide mt-1">
+                        {pkg.subtitle}
+                      </p>
+                    )}
                   </div>
 
                   <div>
